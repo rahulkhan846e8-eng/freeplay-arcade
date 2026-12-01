@@ -87,7 +87,7 @@
         "collection":  "shooters",
         "genre":  "Shooter",
         "url":  "https://combatskirmish.net/quickjoin",
-        "featured":  true,
+        "featured":  false,
         "motif":  "rings",
         "bg":  "#12101a",
         "accent":  "#d8ff3e",
@@ -1989,12 +1989,13 @@
         "collection":  "vpn",
         "genre":  "Superhero Action",
         "url":  "https://spiderman2.lermogames.online/",
-        "featured":  false,
+        "featured":  true,
         "motif":  "grid",
         "bg":  "#0a0c14",
         "accent":  "#ff4b2b",
         "accent2":  "#2c4bff",
-        "index":  135
+        "index":  135,
+        "hasBanner":  true
     },
     {
         "slug":  "monster-hunter-freedom-unite",
@@ -2232,7 +2233,8 @@
         "bg":  "#120a06",
         "accent":  "#ff9933",
         "accent2":  "#38bdf8",
-        "index":  152
+        "index":  152,
+        "hasBanner":  true
     }
 ];
 

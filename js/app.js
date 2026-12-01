@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    ARCADE — site application
    ========================================================================== */
 (function () {
@@ -571,7 +571,7 @@
       var featSlugs = [
         'cyberpunk-2077',
         'gta-v',
-        'counter-strike-16',
+        'spider-man-2',
         'wwe-smackdown-here-comes-the-pain',
         'tekken-5-dark-resurrection',
         'sansad-showdown'
@@ -846,7 +846,7 @@
           '<div>' +
             '<div class="stage-shell">' +
               '<div class="stage stage--play">' +
-                '<div class="idle-cover">' + C.coverHTML(g) + '</div>' +
+                '<div class="idle-cover">' + C.coverHTML(g, '', (g.hasBanner || g.slug === 'spider-man-2' || g.slug === 'sansad-showdown') ? ('assets/covers/' + g.slug + '-banner.jpg') : null) + '</div>' +
                 '<div class="stage-overlay stage-overlay--play">' +
                   (hasServers
                     ? '<span class="eyebrow">Select a server to play / external game</span>' +

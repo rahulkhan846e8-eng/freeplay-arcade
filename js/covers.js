@@ -233,12 +233,13 @@
     '</svg>';
   };
 
-  C.coverHTML = function (game, extraClass) {
+  C.coverHTML = function (game, extraClass, posterOverride) {
     var cls = 'cover-art cover-art--' + game.slug + (extraClass ? ' ' + extraClass : '');
-    var posterSrc = 'assets/covers/' + game.slug + '.jpg';
+    var posterSrc = posterOverride || ('assets/covers/' + game.slug + '.jpg');
     var safeTitle = (game.title || '').replace(/"/g, '&quot;');
+    var fallbackAttr = posterOverride ? ' data-fallback="assets/covers/' + game.slug + '.jpg"' : '';
     return '<div class="' + cls + '">' +
-      '<img class="cover-img" src="' + posterSrc + '" alt="' + safeTitle + ' poster" loading="lazy" onerror="this.style.display=\'none\';var f=this.nextElementSibling;if(f)f.style.display=\'block\';">' +
+      '<img class="cover-img" src="' + posterSrc + '" alt="' + safeTitle + ' poster" loading="lazy"' + fallbackAttr + ' onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;delete this.dataset.fallback;}else{this.style.display=\'none\';var f=this.nextElementSibling;if(f)f.style.display=\'block\';}">' +
       '<div class="cover-fallback" style="display:none;width:100%;height:100%;">' + C.coverSVG(game) + '</div>' +
     '</div>';
   };
