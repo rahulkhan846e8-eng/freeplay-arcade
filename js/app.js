@@ -574,7 +574,13 @@
         'spider-man-2',
         'wwe-smackdown-here-comes-the-pain',
         'tekken-5-dark-resurrection',
-        'sansad-showdown'
+        'sansad-showdown',
+        'forza-horizon-2',
+        'need-for-speed-most-wanted',
+        'hitman-blood-money',
+        'tekken-5',
+        'god-of-war',
+        'grand-theft-auto-san-andreas'
       ];
       var featGames = featSlugs.map(function (slug) { return D.game(slug); }).filter(Boolean);
       featured.innerHTML = featGames.map(function (g, i) {
