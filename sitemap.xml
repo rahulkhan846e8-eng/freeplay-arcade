@@ -271,11 +271,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://arcade.run.place/the-simpsons-hit-and-run</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://arcade.run.place/minecraft-188</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
