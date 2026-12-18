@@ -717,7 +717,7 @@
         "collection":  "open",
         "genre":  "Open world RPG",
         "url":  "https://cyberpunk2077.lol/",
-        "featured":  true,
+        "featured":  false,
         "motif":  "neon",
         "bg":  "#0c0a14",
         "accent":  "#fcee0a",
@@ -3901,6 +3901,21 @@
         "accent":  "#00f0ff",
         "accent2":  "#ffffff",
         "index":  271
+    },
+    {
+        "slug":  "aegis-modern-city-hero",
+        "title":  "Aegis: Modern City Hero",
+        "sourceTitle":  "Aegis: Modern City Hero",
+        "collection":  "open",
+        "genre":  "Superhero Action",
+        "url":  "https://aegis.mnimiy.com/",
+        "featured":  true,
+        "motif":  "rays",
+        "bg":  "#0a0e1a",
+        "accent":  "#ffbd52",
+        "accent2":  "#2c4bff",
+        "index":  272,
+        "hasBanner":  true
     }
 ];
 
