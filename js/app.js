@@ -558,7 +558,7 @@
 
   /* ---------- home ---------- */
   function renderHome() {
-    var heroGames = ['gta-v', 'tekken-5-dark-resurrection', 'aegis-modern-city-hero'];
+    var heroGames = ['gta-v', 'tekken-5-dark-resurrection', 'iron-man-open-world'];
     heroGames.forEach(function (slug) {
       var holder = $('[data-hero-poster="' + slug + '"]');
       var g = D.game(slug);
@@ -569,7 +569,7 @@
     var featured = $('#featured');
     if (featured) {
       var featSlugs = [
-        'aegis-modern-city-hero',
+        'iron-man-open-world',
         'gta-v',
         'spider-man-2',
         'wwe-smackdown-here-comes-the-pain',

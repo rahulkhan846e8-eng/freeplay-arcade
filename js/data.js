@@ -3903,8 +3903,8 @@
         "index":  271
     },
     {
-        "slug":  "aegis-modern-city-hero",
-        "title":  "Aegis: Modern City Hero",
+        "slug":  "iron-man-open-world",
+        "title":  "Iron Man: Open World",
         "sourceTitle":  "Aegis: Modern City Hero",
         "collection":  "open",
         "genre":  "Superhero Action",
